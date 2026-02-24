@@ -1,0 +1,40 @@
+{
+  "servers": [
+    {
+      "id": "us-east-1",
+      "name": "My Squad Server #1",
+      "command_prefix": "!",
+      "adapter": {
+        "host": "game.example.com",
+        "port": 21114,
+        "password": "your-rcon-password",
+        "log_file_path": "/home/squad/server/SquadGame/Saved/Logs/SquadGame.log",
+        "poll_players_interval_sec": 15,
+        "poll_squads_interval_sec": 15,
+        "poll_server_info_interval_sec": 15,
+        "poll_maps_interval_sec": 30,
+        "ping_interval_sec": 120,
+        "reconnect_delay_sec": 10,
+        "dial_timeout_sec": 10
+      },
+      "plugins": {
+        "chatlogger": {
+          "enabled": true
+        },
+        "autobroadcast": {
+          "enabled": true,
+          "interval_sec": 300,
+          "messages": [
+            "Welcome to the server! Please follow the rules.",
+            "Remember: team killing is NOT allowed.",
+            "Join our Discord: discord.gg/example"
+          ]
+        },
+        "teamkillwarn": {
+          "enabled": true,
+          "warn_message": "You team-killed %s. Please be careful!"
+        }
+      }
+    }
+  ]
+}
